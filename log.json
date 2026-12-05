@@ -1,0 +1,161 @@
+[
+  {
+    "id": "rtcf",
+    "template": "lesson",
+    "topic": "Méthode RTCF pour écrire de meilleurs prompts",
+    "builtAt": "2026-12-01",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-01-rtcf.mp4",
+    "youtubeTitle": "La méthode RTCF pour écrire de meilleurs prompts ChatGPT",
+    "postCaption": "Ton prompt fait une seule ligne ? Essaie la méthode RTCF : Rôle, Tâche, Contexte, Format. La suite sur Sevo, lien en bio. #IA #ChatGPT #prompt #astuce",
+    "status": "published",
+    "buffer": {
+      "youtube": "6b0f5c35667b9591ecf11c8b",
+      "tiktok": "6b0f5c374d8d8b8a73473406",
+      "instagram": "6b0f5c394d8d8b8a734734a8"
+    },
+    "publishedAt": "2026-12-01",
+    "note": "rebuilt + gated 2026-12-01 23:40 UTC on current templates and re-hosted (sha1 764b2994) before queuing"
+  },
+  {
+    "id": "hallucinations",
+    "template": "lesson",
+    "topic": "Hallucinations de ChatGPT : 3 réflexes",
+    "builtAt": "2026-12-01",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-02-hallucinations.mp4",
+    "youtubeTitle": "ChatGPT invente parfois des faits : 3 réflexes pour vérifier",
+    "postCaption": "ChatGPT peut inventer des faits avec aplomb. 3 réflexes pour ne plus te faire avoir. Lien en bio pour apprendre l'IA. #IA #ChatGPT #astuce #hallucination",
+    "status": "published",
+    "buffer": {
+      "youtube": "6b0fa932c64318af526d5f0d",
+      "tiktok": "6b0fa9354d8d8b8a7366d79f",
+      "instagram": "6b0fa937a547c92df8433640"
+    },
+    "publishedAt": "2026-12-02",
+    "note": "rebuilt + gated 2026-12-02 on current templates (post captions-band fix) and re-hosted (sha1 9913ef50) before queuing"
+  },
+  {
+    "id": "decouvre-sevo",
+    "template": "showcase",
+    "topic": "Démo de l'app : parcours, quiz, XP, certificats",
+    "builtAt": "2026-12-01",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-03-decouvre-sevo.mp4",
+    "youtubeTitle": "Apprendre l'IA en 5 minutes par jour avec Sevo",
+    "postCaption": "Personne ne t'explique vraiment l'IA ? Des leçons de 5 min, zéro jargon, des certificats. Gratuit sur iPhone, lien en bio. #IA #apprendre #ChatGPT",
+    "status": "published",
+    "buffer": {
+      "youtube": "6b112bc9888bdf01c46eaade",
+      "tiktok": "6b112bcb6e0534dde8859e50",
+      "instagram": "6b112bcdc7557807bd9d42ad"
+    },
+    "publishedAt": "2026-12-03",
+    "note": "rebuilt + gated 2026-12-03 on current templates; caption word 'leçons' shown as 'LECONS' (cedilla leaked below safe zone, Captions kit defect pending) — user-approved workaround"
+  },
+  {
+    "id": "prompt-exemple",
+    "template": "lesson",
+    "topic": "Le prompt \"exemple\" : montrer un exemple à l’IA (few-shot)",
+    "builtAt": "2026-12-03",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-03-prompt-exemple-v2.mp4",
+    "youtubeTitle": "Le prompt exemple : fais écrire ChatGPT comme toi",
+    "postCaption": "Comment faire écrire ChatGPT avec ton style ? Montre-lui un exemple. #chatgpt #prompt #apprendrelia #ia",
+    "status": "rejected",
+    "buffer": {
+      "youtube": "6b0f53a4c64318af524997b1"
+    },
+    "note": "dry-run private on YouTube 2026-12-01; approved for public; rebuilt v2 2026-12-03; rejected by critic gate 2026-12-03 (v1 script)",
+    "format": "copie",
+    "tiktokCaption": "Comment faire écrire ChatGPT avec ton style ? Montre-lui un exemple. #chatgpt #prompt #apprendrelia #ia",
+    "igCaption": "ChatGPT n'écrit pas comme toi ? Montre-lui un exemple de ce que tu veux. Envoie ça à quelqu'un qui galère avec ses prompts. #chatgpt #prompt #ia",
+    "critic": {
+      "total": 64,
+      "hook": 25,
+      "edit": 22,
+      "facts": 17,
+      "vetoes": [
+        "'toujours fade' absolute",
+        "banned 'Des astuces comme ça' / 'Voici'",
+        "promises a daily prompt-trick feed"
+      ]
+    }
+  },
+  {
+    "id": "duel-cadeau",
+    "template": "lesson",
+    "format": "duel",
+    "topic": "Duel de prompts : idée cadeau avec ou sans contexte",
+    "builtAt": "2026-12-03",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-03-duel-cadeau-v3.mp4",
+    "youtubeTitle": "ChatGPT te propose une bougie ? Ajoute du contexte",
+    "tiktokCaption": "Pourquoi ChatGPT donne des idées cadeau si banales ? Donne-lui du contexte. (mise en scène) #chatgpt #prompt #ia #apprendrelia",
+    "igCaption": "ChatGPT t'a proposé une bougie ? Dis-lui pour qui, ce qu'elle aime et ton budget. Envoie ça à quelqu'un qui trouve ChatGPT nul. (mise en scène) #chatgpt #prompt #ia",
+    "postCaption": "Pourquoi ChatGPT donne des idées cadeau si banales ? Donne-lui du contexte. (mise en scène) #chatgpt #prompt #ia #apprendrelia",
+    "pinnedComment": "Et toi, ChatGPT t'a déjà proposé quoi comme cadeau ?",
+    "status": "published",
+    "critic": {
+      "total": 80,
+      "hook": 32,
+      "edit": 22,
+      "facts": 26,
+      "vetoes": []
+    },
+    "publishedAt": "2026-12-04",
+    "buffer": {
+      "youtube": "6b124b1c7081b199b505ce23",
+      "tiktok": "6b124b1e55e39afb9a491a6f",
+      "instagram": "6b124b2155e39afb9a491b48"
+    }
+  },
+  {
+    "id": "quiz-vrai-faux",
+    "template": "quiz",
+    "format": "quiz",
+    "topic": "Quiz : comment ChatGPT écrit (prédiction de la suite)",
+    "builtAt": "2026-12-03",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-03-quiz-vrai-faux-v3.mp4",
+    "youtubeTitle": "Quiz IA : une seule de ces phrases est vraie",
+    "tiktokCaption": "Comment ChatGPT écrit vraiment ? Une seule phrase est vraie : A, B ou C ? #chatgpt #ia #quiz #apprendrelia",
+    "igCaption": "Trois phrases sur l'IA, une seule est vraie. Tu dis A, B ou C ? Envoie ça à quelqu'un qui pense que l'IA réfléchit comme nous. #chatgpt #ia #quiz",
+    "postCaption": "Comment ChatGPT écrit vraiment ? Une seule phrase est vraie : A, B ou C ? #chatgpt #ia #quiz #apprendrelia",
+    "pinnedComment": "Ta réponse : A, B ou C ?",
+    "status": "published",
+    "critic": {
+      "total": 83,
+      "hook": 33,
+      "edit": 22,
+      "facts": 28,
+      "vetoes": []
+    },
+    "publishedAt": "2026-12-05",
+    "buffer": {
+      "youtube": "6b139c98440ea3142961d836",
+      "tiktok": "6b139c9a791eaf0af25312df",
+      "instagram": "6b139c9c553e4aa09ced48c3"
+    }
+  },
+  {
+    "id": "resume-reunion",
+    "template": "lesson",
+    "format": "duel",
+    "topic": "Duel de prompts : résumer un compte rendu de réunion avec ou sans précisions",
+    "builtAt": "2026-12-03",
+    "mediaUrl": "https://sharkipro.github.io/sevo-media/videos/2026-12-03-resume-reunion.mp4",
+    "youtubeTitle": "Résumé ChatGPT trop vague ? Dis-lui pour qui",
+    "tiktokCaption": "Comment avoir un vrai résumé avec ChatGPT ? Dis-lui pour qui, quel format, quoi garder. (mise en scène) #chatgpt #prompt #resume #apprendrelia",
+    "igCaption": "Ton résumé ChatGPT ne dit rien ? Précise pour qui, le format et ce qu'il faut garder. Envoie ça au collègue qui écrit des comptes rendus interminables. (mise en scène) #chatgpt #prompt #ia #apprendrelia",
+    "pinnedComment": "Mails ou réunions : tu lui fais résumer quoi ?",
+    "unitLink": "5",
+    "status": "dry-run",
+    "critic": {
+      "total": 78,
+      "hook": 33,
+      "edit": 19,
+      "facts": 26,
+      "vetoes": []
+    },
+    "buffer": {
+      "youtube": "6b11bc6b53f671874505adce",
+      "tiktok": null,
+      "instagram": null
+    }
+  }
+]
